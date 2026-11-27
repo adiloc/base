@@ -33,12 +33,6 @@ services:
     image: ghcr.io/home-assistant/home-assistant:stable
     volumes:
       - ../../data/homeassistant:/config
-      - ./homeassistant/configuration.yaml:/config/configuration.yaml:ro
-      - ./homeassistant/automations.yaml:/config/automations.yaml:ro
-      - ./homeassistant/groups.yaml:/config/groups.yaml:ro
-      - ./homeassistant/customize.yaml:/config/customize.yaml:ro
-      - ./homeassistant/scenes.yaml:/config/scenes.yaml:ro
-      - ./homeassistant/scripts.yaml:/config/scripts.yaml:ro
       - ../../secrets/homeassistant/secrets.yaml:/config/secrets.yaml:ro
       - /run/dbus:/run/dbus:ro  # dbus socket for bluetooth
     depends_on:

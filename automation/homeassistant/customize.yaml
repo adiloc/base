@@ -1,4 +1,0 @@
-sensor.energy_spent:
-  last_reset: "2022-10-21T00:00:00+00:00"
-  device_class: energy
-  state_class: measurement
