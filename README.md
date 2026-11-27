@@ -20,7 +20,7 @@ I don't just run containers. I design architectures, write security policies, cr
 
 ```
                    ┌───────────────────────────────────────────┐
-                   │                 HOMEBASE                  │
+                   │                 HOMELAB                   │
                    │           Self-Hosted Network             │
                    │                                           │
   ┌──────────┐     │  ┌──────────┐   ┌───────────┐             │
